@@ -1,15 +1,13 @@
 <script src="/meiomask/jquery.js"></script><script src="/meiomask/jquery.metadata.js"></script><script src="https://raw.github.com/fabiomcosta/jquery-meiomask/master/jquery.meio.mask.min.js" type="text/javascript"></script>
-<script type="text/javascript"><!--
+<script type="text/javascript">
   jQuery(function($) {
     $('input[type="text"]').setMask();
   });
-// --></script>
+</script>
 
-<a title="meioMask for Mootools!" href="/projects/moomeiomask">meioMask for Mootools!</a>
+[meioMask for Mootools!](https://github.com/fabiomcosta/mootools-meiomask/)
 
-<a title="meioMask's page at jquery.com" href="http://plugins.jquery.com/project/meiomask">meioMask's page at jquery.com</a>
-
-<a title="meioMask's Git project page" href="http://github.com/fabiomcosta/jquery-meiomask/tree/master">meioMask's Git project page</a>
+[meioMask's Git project page!](http://github.com/fabiomcosta/jquery-meiomask/)
 
 <h2>Menu</h2>
 <ul>
