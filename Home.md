@@ -5,44 +5,18 @@
   });
 </script>
 
-[meioMask for Mootools!](https://github.com/fabiomcosta/mootools-meiomask/)
+* [meioMask for Mootools](https://github.com/fabiomcosta/mootools-meio-mask/)
 
-[meioMask's Git project page!](http://github.com/fabiomcosta/jquery-meiomask/)
+## meioMask download
 
-<h2>Menu</h2>
-<ul>
-	<li><a title="Download it!" href="#mm_download">Download it!</a></li>
-	<li><a title="Features" href="#mm_features">Features</a></li>
-	<li><a title="Compatibility" href="#mm_compatibility">Compatibility</a></li>
-	<li><a title="Usage" href="#mm_usage">Usage</a></li>
-	<li><a title="Options" href="#mm_options">Options</a></li>
-	<li><a title="FixedChars" href="#mm_fixedchars">FixedChars</a></li>
-	<li><a title="Rules" href="#mm_rules">Rules</a></li>
-	<li><a title="Masks" href="#mm_masks">Masks</a></li>
-	<li><a title="Demos" href="#mm_demos">Demos</a>
-<ul>
-	<li><a title="Standalone" href="#mm_standalone">Standalone</a></li>
-	<li><a title="With Metadata Plugin" href="#mm_metadata">With Metadata Plugin</a></li>
-	<li><a title="Paste Feature Demo" href="#mm_paste">Paste Feature</a></li>
-	<li><a title="Change on-the-fly" href="#mm_change_on_the_fly">Change on-the-fly</a></li>
-	<li><a title="The $.mask.string() Function" href="#mm_mask_string">The $.mask.string() Function</a></li>
-	<li><a title="Applied to a Readonly Input" href="#mm_readonly">Applied to a Readonly Input</a></li>
-	<li><a title="The Callbacks" href="#mm_callback">The Callbacks</a></li>
-	<li><a title="Signed Reverse Masks" href="#mm_signed">Signed Reverse Masks</a></li>
-	<li><a title="'repeat' mask type" href="#mm_repeatmask">The 'repeat' Mask Type</a></li>
-</ul>
-</li>
-	<li><a title="Changelog" href="#mm_changelog">Changelog</a></li>
-	<li><a title="License" href="#mm_license">License</a></li>
-	<li><a title="Post a Comment" href="#respond">Post Comment</a></li>
-</ul>
-<h2 id="mm_download">meioMask download</h2>
-<ul>
-	<li><a title="Download it!" href="https://raw.github.com/fabiomcosta/jquery-meiomask/master/jquery.meio.mask.js">Download meioMask</a></li>
-	<li><a title="Download it!" href="https://raw.github.com/fabiomcosta/jquery-meiomask/master/jquery.meio.mask.min.js">Download meioMask minified (YUI Compressor)</a></li>
-</ul>
-<p>Encoding is important if you are going to use the mask with special characters like Ã¡Ã©Ã£ (rule '@', see below for more). If you are going to allow these characters at your masked inputs and your page enconding is not UTF8, then you should add the charset attribute with value UTF8 to your script tag, like so:</p>
-[sourcecode lang='html']<script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>[/sourcecode]
+* [Download meioMask (development)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.js)
+* [Download meioMask minified (YUI Compressor)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.min.js)
+
+Encoding is important if you are going to use the mask with special characters like Ã¡Ã©Ã£ (rule '@', see below for more). If you are going to allow these characters at your masked inputs and your page enconding is not UTF8, then you should add the charset attribute with value UTF8 to your script tag, like so:
+```
+<script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>
+```
+
 <h2 id="mm_features">meioMask features</h2>
 <ul>
 	<li>Accepts paste event;</li>
