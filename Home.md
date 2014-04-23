@@ -14,12 +14,13 @@
 * [Download meioMask (development)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.js)
 * [Download meioMask minified (YUI Compressor)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.min.js)
 
-Encoding is important if you are going to use the mask with special characters like áéíóú (rule '@', see below for more). If you are going to allow these characters at your masked inputs and your page enconding is not UTF8, then you should add the charset attribute with value UTF8 to your script tag, like so:
+Encoding is important if you are going to use the mask with special characters like áéíóú (rule '@', see below for more). If you are going to allow these characters at your masked inputs and your page encoding is not UTF8, then you should add the charset attribute with value UTF8 to your script tag, like so:
 ```html
 <script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>
 ```
 
 ## features
+
 * Accepts paste event;
 * Has fixed and reverse mask types (allow number mask);
 * You can still use your hotkeys and others (ex: ctrl+t, ctrl+f5, TAB ...);
@@ -30,17 +31,20 @@ Encoding is important if you are going to use the mask with special characters l
 * And much more!
 
 ## compatibility
-<p>meioMask has been tested with jQuery 1.7.2 on all major browsers:</p>
-<ul>
-	<li>Firefox2, Firefox3, Firefox3.5 (Win, Mac, Linux);</li>
-	<li>IE6, IE7, IE8 (Win);</li>
-	<li>Chrome (Win, Mac, Linux);</li>
-	<li>Safari3.2, Safari4 (Win, Mac, iPhone, yes, it supports iPhone!);</li>
-	<li>Opera (Win, Mac, Linux).</li>
-</ul>
-<h2 id="mm_usage">meioMask usage</h2>
-<p>It's a snap to use:</p>
-[sourcecode lang='html']<!-- include jquery library and meioMask plugin -->
+
+meioMask has been tested with jQuery 1.7.2 on all major browsers:
+
+* Firefox2, Firefox3, Firefox3.5 (Win, Mac, Linux);
+* IE6, IE7, IE8 (Win);
+* Chrome (Win, Mac, Linux);
+* Safari3.2, Safari4 (Win, Mac, iPhone, yes, it supports iPhone!);
+* Opera (Win, Mac, Linux).
+
+## usage
+
+It's a snap to use:
+```html
+<!-- include jquery library and meioMask plugin -->
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>
 <script type="text/javascript">
@@ -48,10 +52,14 @@ Encoding is important if you are going to use the mask with special characters l
   jQuery(function($) {
     $('input[type="text"]').setMask();
   });
-</script>[/sourcecode]
-<h2 id="mm_options">meioMask options</h2>
-It just has the options bellow that will be applyed by default if you don't specify any.
-[sourcecode lang='javascript']$.mask.options = {
+</script>
+```
+
+## options
+
+It just has the options below that will be applied by default if you don't specify any.
+```js
+$.mask.options = {
   attr: 'alt',              // an attr to look for the mask name or the mask itself
   mask: null,               // the mask to be used on the input
   type: 'fixed',            // the mask of this mask
@@ -65,7 +73,9 @@ It just has the options bellow that will be applyed by default if you don't spec
   onInvalid: function(){},
   onValid: function(){},
   onOverflow: function(){}
-};[/sourcecode]
+};
+```
+
 <h2 id="mm_fixedchars">meioMask fixed characters</h2>
 FixedChars, as the name says, are the fixed characters that you will have on your mask. For example if you mask is '99/99/99' you will probably want to have the '/' to be a fixedChar. So the fixedChars value can be '[/]'.
 
