@@ -1,4 +1,6 @@
-<script src="/meiomask/jquery.js"></script><script src="/meiomask/jquery.metadata.js"></script><script src="https://raw.github.com/fabiomcosta/jquery-meiomask/master/jquery.meio.mask.min.js" type="text/javascript"></script>
+<script src="/meiomask/jquery.js"></script>
+<script src="/meiomask/jquery.metadata.js"></script>
+<script src="https://raw.github.com/fabiomcosta/jquery-meiomask/master/jquery.meio.mask.min.js"></script>
 <script type="text/javascript">
   jQuery(function($) {
     $('input[type="text"]').setMask();
@@ -17,19 +19,17 @@ Encoding is important if you are going to use the mask with special characters l
 <script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>
 ```
 
-<h2 id="mm_features">meioMask features</h2>
-<ul>
-	<li>Accepts paste event;</li>
-	<li>Has fixed and reverse mask types ( allow number mask );</li>
-	<li>You can still use your hotkeys and others (ex: ctrl+t, ctrl+f5, TAB ...);</li>
-	<li>Supports <a href="http://docs.jquery.com/Plugins/Metadata/metadata">metadata</a> plugin;</li>
-	<li>Works with iPhone;</li>
-	<li>Allow default values;</li>
-	<li>Has callbacks for invalid inputs, valid and overflow;</li>
-	<li>Has function to mask strings;</li>
-	<li>And much more!</li>
-</ul>
-<h2 id="mm_compatibility">meioMask compatibility</h2>
+## features
+* Accepts paste event;
+* Has fixed and reverse mask types (allow number mask);
+* You can still use your hotkeys and others (ex: ctrl+t, ctrl+f5, TAB ...);
+* Works with iPhone;
+* Allow default values;
+* Has callbacks for invalid inputs, valid and overflow;
+* Has function to mask strings;
+* And much more!
+
+## compatibility
 <p>meioMask has been tested with jQuery 1.7.2 on all major browsers:</p>
 <ul>
 	<li>Firefox2, Firefox3, Firefox3.5 (Win, Mac, Linux);</li>
