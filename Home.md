@@ -7,13 +7,13 @@
 
 * [meioMask for Mootools](https://github.com/fabiomcosta/mootools-meio-mask/)
 
-## meioMask download
+## download
 
 * [Download meioMask (development)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.js)
 * [Download meioMask minified (YUI Compressor)](https://raw.githubusercontent.com/fabiomcosta/jquery-meiomask/master/dist/meiomask.min.js)
 
 Encoding is important if you are going to use the mask with special characters like Ã¡Ã©Ã£ (rule '@', see below for more). If you are going to allow these characters at your masked inputs and your page enconding is not UTF8, then you should add the charset attribute with value UTF8 to your script tag, like so:
-```
+```html
 <script type="text/javascript" src="jquery.meiomask.js" charset="utf-8"></script>
 ```
 
