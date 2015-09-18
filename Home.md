@@ -158,7 +158,7 @@ All the previously mentioned options are accepted to be used with your own creat
 
 ## demos
 
-// TODO move this to a jsfiddle
+[Standalone demo at JsFiddle](https://jsfiddle.net/leocaseiro/wynoptt1/)
 ```html
 <h3 id="mm_standalone">standalone</h3>
 <form action="index_submit" method="get"> <fieldset>
@@ -180,7 +180,7 @@ All the previously mentioned options are accepted to be used with your own creat
 
 We now will see the paste feature of this plugin, and how nice it is. I want you to copy some texts and paste them on the input. You'll see that it just pastes what is correct for the field.
 
-// TODO move this to a jsfiddle
+[Copy and Paste at JsFiddle](https://jsfiddle.net/leocaseiro/q8uebre7/1/)
 ```html
 <form action="index_submit" method="get">
 <fieldset>
@@ -198,7 +198,7 @@ They will all give the same result! Imagine your visitor using it! It's the way 
 
 ### change mask on-the-fly
 
-// TODO move this to a jsfiddle
+[Demo Change Mask on The Fly on JsFiddle](https://jsfiddle.net/leocaseiro/vrhah9ha/1/)
 ```html
 <form action="index_submit" method="get"> <fieldset>
 <legend>Example form with the change-on-the-fly feature</legend>
@@ -209,6 +209,7 @@ They will all give the same result! Imagine your visitor using it! It's the way 
   <li><a onclick="jQuery('#change_mask').setMask('(aaa) **-9999').val('');return false;" href="#">Change mask to '(aaa) **-9999'</a></li>
   <li><a onclick="jQuery('#change_mask').unsetMask().val('');return false;" href="#">unset the mask</a></li>
 </ul>
+</form>
 ```
 
 You can use it like you do with most of jQuery functions, chaining other functions. At this example the code for the first button is:
@@ -221,7 +222,7 @@ This code sets the mask for all the elements that matches the selector '#change_
 
 ### mask string example
 
-// TODO move this to a jsfiddle
+[Mask string example on JsFiddle](https://jsfiddle.net/leocaseiro/r1yphtc0/1/)
 ```html
 <form action="index_submit" method="get">
 <fieldset>
@@ -255,7 +256,7 @@ This code sets the mask for all the elements that matches the selector '#change_
 
 ### read-only inputs
 
-// TODO move this to a jsfiddle
+[Read-only at jsfiddle](https://jsfiddle.net/leocaseiro/bzqr90k7/1/)
 ```html
 <form action="index_submit" method="get"> <fieldset>
 <legend>Example that shows a readonly input working as it should (some plugins breaks this!)</legend>
